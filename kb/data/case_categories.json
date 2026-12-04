@@ -1,0 +1,286 @@
+{
+  "CASE-001": {
+    "key": "other",
+    "name": "其他消费"
+  },
+  "CASE-002": {
+    "key": "digital",
+    "name": "数码家电"
+  },
+  "CASE-003": {
+    "key": "travel",
+    "name": "旅游出行"
+  },
+  "CASE-004": {
+    "key": "apparel",
+    "name": "服饰美妆"
+  },
+  "CASE-005": {
+    "key": "education",
+    "name": "教育培训"
+  },
+  "CASE-006": {
+    "key": "prepaid",
+    "name": "预付卡"
+  },
+  "CASE-007": {
+    "key": "auto",
+    "name": "汽车出行"
+  },
+  "CASE-008": {
+    "key": "prepaid",
+    "name": "预付卡"
+  },
+  "CASE-009": {
+    "key": "education",
+    "name": "教育培训"
+  },
+  "CASE-010": {
+    "key": "other",
+    "name": "其他消费"
+  },
+  "CASE-011": {
+    "key": "food",
+    "name": "食品餐饮"
+  },
+  "CASE-012": {
+    "key": "digital",
+    "name": "数码家电"
+  },
+  "CASE-013": {
+    "key": "auto",
+    "name": "汽车出行"
+  },
+  "CASE-014": {
+    "key": "prepaid",
+    "name": "预付卡"
+  },
+  "CASE-015": {
+    "key": "apparel",
+    "name": "服饰美妆"
+  },
+  "CASE-016": {
+    "key": "travel",
+    "name": "旅游出行"
+  },
+  "CASE-017": {
+    "key": "food",
+    "name": "食品餐饮"
+  },
+  "CASE-018": {
+    "key": "home",
+    "name": "家装房产"
+  },
+  "CASE-019": {
+    "key": "home",
+    "name": "家装房产"
+  },
+  "CASE-020": {
+    "key": "home",
+    "name": "家装房产"
+  },
+  "CASE-021": {
+    "key": "food",
+    "name": "食品餐饮"
+  },
+  "CASE-022": {
+    "key": "food",
+    "name": "食品餐饮"
+  },
+  "CASE-023": {
+    "key": "travel",
+    "name": "旅游出行"
+  },
+  "CASE-024": {
+    "key": "education",
+    "name": "教育培训"
+  },
+  "CASE-025": {
+    "key": "education",
+    "name": "教育培训"
+  },
+  "CASE-026": {
+    "key": "prepaid",
+    "name": "预付卡"
+  },
+  "CASE-027": {
+    "key": "prepaid",
+    "name": "预付卡"
+  },
+  "CASE-028": {
+    "key": "prepaid",
+    "name": "预付卡"
+  },
+  "CASE-029": {
+    "key": "other",
+    "name": "其他消费"
+  },
+  "CASE-030": {
+    "key": "food",
+    "name": "食品餐饮"
+  },
+  "CASE-031": {
+    "key": "food",
+    "name": "食品餐饮"
+  },
+  "CASE-032": {
+    "key": "travel",
+    "name": "旅游出行"
+  },
+  "CASE-033": {
+    "key": "travel",
+    "name": "旅游出行"
+  },
+  "CASE-034": {
+    "key": "auto",
+    "name": "汽车出行"
+  },
+  "CASE-035": {
+    "key": "apparel",
+    "name": "服饰美妆"
+  },
+  "CASE-036": {
+    "key": "digital",
+    "name": "数码家电"
+  },
+  "CASE-037": {
+    "key": "other",
+    "name": "其他消费"
+  },
+  "CASE-038": {
+    "key": "other",
+    "name": "其他消费"
+  },
+  "CASE-039": {
+    "key": "other",
+    "name": "其他消费"
+  },
+  "CASE-040": {
+    "key": "other",
+    "name": "其他消费"
+  },
+  "CASE-041": {
+    "key": "other",
+    "name": "其他消费"
+  },
+  "CASE-042": {
+    "key": "travel",
+    "name": "旅游出行"
+  },
+  "CASE-043": {
+    "key": "digital",
+    "name": "数码家电"
+  },
+  "CASE-044": {
+    "key": "education",
+    "name": "教育培训"
+  },
+  "CASE-045": {
+    "key": "auto",
+    "name": "汽车出行"
+  },
+  "CASE-046": {
+    "key": "home",
+    "name": "家装房产"
+  },
+  "CASE-047": {
+    "key": "other",
+    "name": "其他消费"
+  },
+  "CASE-048": {
+    "key": "apparel",
+    "name": "服饰美妆"
+  },
+  "CASE-049": {
+    "key": "other",
+    "name": "其他消费"
+  },
+  "CASE-050": {
+    "key": "home",
+    "name": "家装房产"
+  },
+  "CASE-051": {
+    "key": "auto",
+    "name": "汽车出行"
+  },
+  "CASE-052": {
+    "key": "food",
+    "name": "食品餐饮"
+  },
+  "CASE-053": {
+    "key": "apparel",
+    "name": "服饰美妆"
+  },
+  "CASE-054": {
+    "key": "other",
+    "name": "其他消费"
+  },
+  "CASE-055": {
+    "key": "travel",
+    "name": "旅游出行"
+  },
+  "CASE-056": {
+    "key": "travel",
+    "name": "旅游出行"
+  },
+  "CASE-057": {
+    "key": "other",
+    "name": "其他消费"
+  },
+  "CASE-058": {
+    "key": "other",
+    "name": "其他消费"
+  },
+  "CASE-059": {
+    "key": "education",
+    "name": "教育培训"
+  },
+  "CASE-060": {
+    "key": "food",
+    "name": "食品餐饮"
+  },
+  "CASE-061": {
+    "key": "other",
+    "name": "其他消费"
+  },
+  "CASE-062": {
+    "key": "travel",
+    "name": "旅游出行"
+  },
+  "CASE-063": {
+    "key": "other",
+    "name": "其他消费"
+  },
+  "CASE-064": {
+    "key": "home",
+    "name": "家装房产"
+  },
+  "CASE-065": {
+    "key": "other",
+    "name": "其他消费"
+  },
+  "CASE-066": {
+    "key": "auto",
+    "name": "汽车出行"
+  },
+  "CASE-067": {
+    "key": "apparel",
+    "name": "服饰美妆"
+  },
+  "CASE-068": {
+    "key": "other",
+    "name": "其他消费"
+  },
+  "CASE-069": {
+    "key": "digital",
+    "name": "数码家电"
+  },
+  "CASE-070": {
+    "key": "digital",
+    "name": "数码家电"
+  },
+  "CASE-071": {
+    "key": "apparel",
+    "name": "服饰美妆"
+  }
+}

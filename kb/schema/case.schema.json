@@ -1,0 +1,52 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://weavefox.local/consumer-rights-kb/case.schema.json",
+  "title": "ConsumerCase",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "id", "title", "source_type", "source_org", "source_url", "published_at",
+    "region", "scenario_tags", "facts", "dispute_focus", "outcome",
+    "compensation_range", "legal_bases", "consumer_tips", "evidence_list",
+    "privacy_level", "anonymization_notes", "is_synthetic", "quality_score",
+    "source_language", "collected_at"
+  ],
+  "properties": {
+    "id": { "type": "string", "pattern": "^CASE-[0-9]{3}$" },
+    "title": { "type": "string", "minLength": 6 },
+    "source_type": {
+      "type": "string",
+      "enum": ["消协调解", "法院判决", "公益诉讼", "行政查处", "行政查处+消协调解", "集体诉讼/示范调解", "其他"]
+    },
+    "source_org": { "type": "string", "minLength": 2 },
+    "source_url": { "type": "string", "format": "uri" },
+    "published_at": { "type": "string", "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}$" },
+    "region": { "type": "string", "minLength": 2 },
+    "scenario_tags": { "type": "array", "minItems": 1, "items": { "type": "string" } },
+    "facts": { "type": "string", "minLength": 50 },
+    "dispute_focus": { "type": "string", "minLength": 10 },
+    "outcome": { "type": "string", "minLength": 10 },
+    "compensation_range": { "type": "string" },
+    "legal_bases": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["law", "article"],
+        "properties": {
+          "law": { "type": "string" },
+          "article": { "type": "string", "pattern": "^第[一二三四五六七八九十百千零]+条$" }
+        }
+      }
+    },
+    "consumer_tips": { "type": "array", "minItems": 1, "items": { "type": "string" } },
+    "evidence_list": { "type": "array", "minItems": 1, "items": { "type": "string" } },
+    "privacy_level": { "type": "string", "enum": ["public", "public_anonymized", "internal"] },
+    "anonymization_notes": { "type": "string", "minLength": 10 },
+    "is_synthetic": { "type": "boolean" },
+    "quality_score": { "type": "integer", "minimum": 1, "maximum": 5 },
+    "source_language": { "type": "string" },
+    "collected_at": { "type": "string", "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}$" }
+  }
+}

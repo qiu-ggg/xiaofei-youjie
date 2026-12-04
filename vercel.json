@@ -1,0 +1,1 @@
+{"$schema":"https://openapi.vercel.sh/vercel.json","buildCommand":"npm run build","functions":{"api/index.js":{"includeFiles":"kb/**"}},"outputDirectory":"dist","rewrites":[{"destination":"/api/index.js","source":"/api/:path*"}]}

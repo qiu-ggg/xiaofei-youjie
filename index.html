@@ -1,0 +1,136 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <meta name="theme-color" content="#123B70" />
+    <title>消费有解 · 消费遇到问题，别让维权无从下手</title>
+    <meta
+      name="description"
+      content="消费有解：59 个真实维权案例、70 条现行法条与 8 篇场景指引。看看相似经历，找到有效方法。"
+    />
+    <link rel="llms" href="llms.txt" />
+    <link rel="alternate" type="text/plain" href="read/all.txt" title="全量纯文本" />
+    <link rel="icon" type="image/svg+xml" href="favicon.svg" />
+    <link rel="preload" href="favicon.svg" as="image" type="image/svg+xml" />
+    <style>
+      /* 首屏骨架屏：纯 CSS、无 JS 依赖，与首页 Hero 结构一致。
+         Vue 挂载时会整体替换 #app 的内容，骨架不会残留。 */
+      .skel {
+        background: #fff;
+        border-bottom: 1px solid #e5eaf2;
+        font-family: -apple-system, 'PingFang SC', 'Microsoft YaHei', sans-serif;
+      }
+      .skel-wrap {
+        max-width: 860px;
+        margin: 0 auto;
+        padding: 64px 20px 56px;
+        text-align: center;
+      }
+      .skel-pill {
+        display: inline-block;
+        width: 220px;
+        max-width: 70%;
+        height: 28px;
+        border-radius: 999px;
+        background: #eff6ff;
+        border: 1px solid #e5eaf2;
+      }
+      .skel h1 {
+        margin: 28px 0 0;
+        font-size: 30px;
+        line-height: 1.35;
+        font-weight: 600;
+        color: #172b4d;
+        letter-spacing: -0.02em;
+      }
+      .skel h1 span {
+        color: #2563eb;
+      }
+      .skel-search {
+        max-width: 700px;
+        height: 60px;
+        margin: 36px auto 0;
+        border-radius: 16px;
+        border: 1px solid #e5eaf2;
+        background: #f8fafc;
+      }
+      .skel-stats {
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        max-width: 820px;
+        margin: 48px auto 0;
+        border: 1px solid #e5eaf2;
+        border-radius: 14px;
+        overflow: hidden;
+        background: #fff;
+      }
+      .skel-stats div {
+        padding: 24px 8px;
+      }
+      .skel-stats div + div {
+        border-left: 1px solid #e5eaf2;
+      }
+      .skel-num {
+        height: 26px;
+        width: 52px;
+        margin: 0 auto;
+        border-radius: 6px;
+        background: #eef2f7;
+      }
+      .skel-label {
+        height: 12px;
+        width: 64px;
+        margin: 10px auto 0;
+        border-radius: 6px;
+        background: #f1f5f9;
+      }
+      .skel-bar {
+        animation: skel-shimmer 1.6s ease-in-out infinite;
+      }
+      @keyframes skel-shimmer {
+        0%, 100% { opacity: 1; }
+        50% { opacity: 0.55; }
+      }
+      @media (prefers-reduced-motion: reduce) {
+        .skel-bar { animation: none; }
+      }
+      @media (min-width: 640px) {
+        .skel h1 { font-size: 46px; }
+        .skel-wrap { padding-top: 80px; }
+      }
+    </style>
+  </head>
+  <body>
+    <div id="app">
+      <div class="skel">
+        <div class="skel-wrap">
+          <span class="skel-pill" aria-hidden="true"></span>
+          <h1>消费遇到问题，<br /><span>别让维权无从下手。</span></h1>
+          <div class="skel-search skel-bar" aria-hidden="true"></div>
+          <div class="skel-stats" aria-hidden="true">
+            <div><div class="skel-num skel-bar"></div><div class="skel-label"></div></div>
+            <div><div class="skel-num skel-bar"></div><div class="skel-label"></div></div>
+            <div><div class="skel-num skel-bar"></div><div class="skel-label"></div></div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <noscript>
+      <div style="max-width:820px;margin:0 auto;padding:24px 20px;font:16px/1.75 -apple-system,'PingFang SC','Microsoft YaHei',sans-serif;color:#1c1f23">
+        <h1 style="font-size:24px;margin:0 0 8px">消费有解 — 消费者维权资料库</h1>
+        <p style="color:#47505a;margin:0 0 16px">
+          本页面需要 JavaScript 才能使用交互版。纯文本版可直接阅读：59 个官方案例、70 条现行法条、8 篇场景指引。
+        </p>
+        <ul>
+          <li><a href="read/">文本版总览</a></li>
+          <li><a href="read/cases.html">案例库</a></li>
+          <li><a href="read/legal.html">法律条文库</a></li>
+          <li><a href="read/guides.html">场景指引</a></li>
+          <li><a href="read/all.txt">全量纯文本</a></li>
+        </ul>
+      </div>
+    </noscript>
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>

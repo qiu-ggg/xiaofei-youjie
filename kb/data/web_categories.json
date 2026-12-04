@@ -1,0 +1,64 @@
+{
+  "categories": [
+    {
+      "key": "digital",
+      "name": "数码家电",
+      "order": 1,
+      "source": "web"
+    },
+    {
+      "key": "prepaid",
+      "name": "预付卡",
+      "order": 2,
+      "source": "web"
+    },
+    {
+      "key": "education",
+      "name": "教育培训",
+      "order": 3,
+      "source": "web"
+    },
+    {
+      "key": "home",
+      "name": "家装房产",
+      "order": 4,
+      "source": "web"
+    },
+    {
+      "key": "travel",
+      "name": "旅游出行",
+      "order": 5,
+      "source": "web"
+    },
+    {
+      "key": "food",
+      "name": "食品餐饮",
+      "order": 6,
+      "source": "web"
+    },
+    {
+      "key": "apparel",
+      "name": "服饰美妆",
+      "order": 7,
+      "source": "web"
+    },
+    {
+      "key": "auto",
+      "name": "汽车出行",
+      "order": 8,
+      "source": "web"
+    },
+    {
+      "key": "general",
+      "name": "通用维权规则",
+      "order": 9,
+      "source": "auxiliary"
+    },
+    {
+      "key": "other",
+      "name": "其他消费",
+      "order": 10,
+      "source": "auxiliary"
+    }
+  ]
+}

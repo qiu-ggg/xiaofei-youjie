@@ -1,0 +1,26 @@
+{
+  "name": "消费有解 · 维权资料库",
+  "version": "0.2",
+  "generatedAt": "2026-11-26",
+  "counts": {
+    "cases": 71,
+    "legal": 79,
+    "guides": 8,
+    "categories": 10
+  },
+  "authors": {
+    "case": "官方",
+    "note": "真实案例在界面上一律署名为「官方」，具体来源机构仅保留在数据里供溯源。"
+  },
+  "disclaimer": "资料库内容仅供参考，不构成法律意见；重大事项请咨询执业律师。",
+  "sources": {
+    "cases": "中消协及地方消协、消保委公开案例，每条保留 sourceUrl",
+    "legal": "法律法规官方公开文本，每条保留 sourceUrl"
+  },
+  "files": {
+    "cases": "library/cases.json",
+    "legal": "library/legal.json",
+    "guides": "library/guides.json",
+    "categories": "library/categories.json"
+  }
+}

@@ -1,0 +1,1 @@
+{"$schema":"https://modelscope.cn/api/v1/studios/deploy_schema.json","port":7860,"resource_configuration":"platform/2v-cpu-8g-mem","sdk_type":"docker"}

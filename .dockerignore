@@ -1,0 +1,7 @@
+node_modules
+dist
+.git
+.vercel
+.alipay-sandbox.json
+.env*
+server/data/

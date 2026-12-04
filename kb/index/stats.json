@@ -1,0 +1,11 @@
+{
+  "documents": 84,
+  "by_type": {
+    "legal": 59,
+    "case": 17,
+    "guide": 8
+  },
+  "characters": 22482,
+  "avg_characters": 267.6,
+  "note": "可直接用于 embedding / 向量库；text 字段为建议的 embedding 输入。"
+}

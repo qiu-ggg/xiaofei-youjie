@@ -1,0 +1,10 @@
+{"id": "VAGUE-01", "question": "我笔记本屏幕上突然出现一条绿线，买了才半年，商家说是人为弄坏的让我自己掏钱修，这合理吗？", "expectedCaseId": "CASE-002", "expectedCategory": "digital"}
+{"id": "VAGUE-02", "question": "健身房办了卡还没怎么去，现在想退，店里说退不了怎么办？", "expectedCaseId": "CASE-027", "expectedCategory": "prepaid"}
+{"id": "VAGUE-03", "question": "中午点的外卖，吃到一半发现里面有根头发，商家只肯退餐费，我能要求更多赔偿吗？", "expectedCaseId": "CASE-060", "expectedCategory": "food"}
+{"id": "VAGUE-04", "question": "提前订好的酒店临时有事去不了，酒店说一分钱不退，这钱还能要回来吗？", "expectedCaseId": "CASE-003", "expectedCategory": "travel"}
+{"id": "VAGUE-05", "question": "网上买的衣服收到发现和图片上差很多，想退商家不让退，怎么办？", "expectedCaseId": "CASE-156", "expectedCategory": "apparel"}
+{"id": "VAGUE-06", "question": "给孩子报的培训班才上了两节课就不想上了，机构说剩下的钱不退，能退吗？", "expectedCaseId": "CASE-108", "expectedCategory": "education"}
+{"id": "VAGUE-07", "question": "刚提的新车开了几天就发现有异响，4S店只肯修不肯换，我该怎么办？", "expectedCaseId": "CASE-122", "expectedCategory": "auto"}
+{"id": "VAGUE-08", "question": "楼下理发店突然关门了，我卡里还剩好几百块钱，这钱怎么办？", "expectedCaseId": "CASE-096", "expectedCategory": "prepaid"}
+{"id": "VAGUE-09", "question": "快递寄的东西到了发现坏了，快递公司只肯赔一点点，合理吗？", "expectedCaseId": "CASE-061", "expectedCategory": "other"}
+{"id": "VAGUE-10", "question": "在直播间买的东西收到发现是假的，主播不认账，我能怎么办？", "expectedCaseId": "CASE-192", "expectedCategory": "other"}

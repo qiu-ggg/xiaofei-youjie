@@ -1,0 +1,22 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://weavefox.local/consumer-rights-kb/scenario_guide.schema.json",
+  "title": "ScenarioGuide",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "id", "title", "scenario_tags", "issue", "legal_points",
+    "evidence", "steps", "pitfalls", "disclaimer"
+  ],
+  "properties": {
+    "id": { "type": "string", "pattern": "^GUIDE-[0-9]{3}$" },
+    "title": { "type": "string", "minLength": 6 },
+    "scenario_tags": { "type": "array", "minItems": 1, "items": { "type": "string" } },
+    "issue": { "type": "string", "minLength": 10 },
+    "legal_points": { "type": "array", "minItems": 1, "items": { "type": "string" } },
+    "evidence": { "type": "array", "minItems": 1, "items": { "type": "string" } },
+    "steps": { "type": "array", "minItems": 1, "items": { "type": "string" } },
+    "pitfalls": { "type": "array", "minItems": 1, "items": { "type": "string" } },
+    "disclaimer": { "type": "string" }
+  }
+}

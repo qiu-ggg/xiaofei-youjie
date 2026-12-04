@@ -1,0 +1,14 @@
+node_modules
+dist
+.chrome-*
+.shots
+*.local
+.DS_Store
+
+# 支付配置与运行时数据，禁止提交
+/.alipay-sandbox.json
+.alipay-sandbox.json
+.env
+.env.*
+server/data/
+.vercel

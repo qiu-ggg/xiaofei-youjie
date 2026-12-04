@@ -1,0 +1,133 @@
+{
+  "version": "1.0",
+  "generated_at": "2026-11-13",
+  "chunk_rule": "每个 chunk 的第一行是类别名称；cases 一个主分类，legal 可按适用类别重复，guides 一个主分类。",
+  "total_chunks": 216,
+  "categories": [
+    {
+      "key": "digital",
+      "name": "数码家电",
+      "order": 1,
+      "source": "web",
+      "counts": {
+        "case": 6,
+        "legal": 31,
+        "guide": 5,
+        "total": 42
+      }
+    },
+    {
+      "key": "prepaid",
+      "name": "预付卡",
+      "order": 2,
+      "source": "web",
+      "counts": {
+        "case": 6,
+        "legal": 6,
+        "guide": 1,
+        "total": 13
+      }
+    },
+    {
+      "key": "education",
+      "name": "教育培训",
+      "order": 3,
+      "source": "web",
+      "counts": {
+        "case": 6,
+        "legal": 6,
+        "guide": 0,
+        "total": 12
+      }
+    },
+    {
+      "key": "home",
+      "name": "家装房产",
+      "order": 4,
+      "source": "web",
+      "counts": {
+        "case": 6,
+        "legal": 4,
+        "guide": 0,
+        "total": 10
+      }
+    },
+    {
+      "key": "travel",
+      "name": "旅游出行",
+      "order": 5,
+      "source": "web",
+      "counts": {
+        "case": 9,
+        "legal": 10,
+        "guide": 0,
+        "total": 19
+      }
+    },
+    {
+      "key": "food",
+      "name": "食品餐饮",
+      "order": 6,
+      "source": "web",
+      "counts": {
+        "case": 8,
+        "legal": 13,
+        "guide": 2,
+        "total": 23
+      }
+    },
+    {
+      "key": "apparel",
+      "name": "服饰美妆",
+      "order": 7,
+      "source": "web",
+      "counts": {
+        "case": 7,
+        "legal": 12,
+        "guide": 0,
+        "total": 19
+      }
+    },
+    {
+      "key": "auto",
+      "name": "汽车出行",
+      "order": 8,
+      "source": "web",
+      "counts": {
+        "case": 6,
+        "legal": 12,
+        "guide": 0,
+        "total": 18
+      }
+    },
+    {
+      "key": "general",
+      "name": "通用维权规则",
+      "order": 9,
+      "source": "auxiliary",
+      "counts": {
+        "case": 0,
+        "legal": 35,
+        "guide": 0,
+        "total": 35
+      }
+    },
+    {
+      "key": "other",
+      "name": "其他消费",
+      "order": 10,
+      "source": "auxiliary",
+      "counts": {
+        "case": 17,
+        "legal": 8,
+        "guide": 0,
+        "total": 25
+      }
+    }
+  ],
+  "documents": {
+    "case": 71,
+    "legal": 79,
+    "guide": 8
+  }
+}

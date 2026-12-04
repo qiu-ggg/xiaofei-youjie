@@ -1,0 +1,678 @@
+{
+  "LAW-CL-008": [
+    {
+      "key": "general",
+      "name": "通用维权规则"
+    },
+    {
+      "key": "apparel",
+      "name": "服饰美妆"
+    },
+    {
+      "key": "other",
+      "name": "其他消费"
+    }
+  ],
+  "LAW-CL-009": [
+    {
+      "key": "general",
+      "name": "通用维权规则"
+    }
+  ],
+  "LAW-CL-010": [
+    {
+      "key": "general",
+      "name": "通用维权规则"
+    }
+  ],
+  "LAW-CL-011": [
+    {
+      "key": "general",
+      "name": "通用维权规则"
+    }
+  ],
+  "LAW-CL-018": [
+    {
+      "key": "general",
+      "name": "通用维权规则"
+    },
+    {
+      "key": "home",
+      "name": "家装房产"
+    },
+    {
+      "key": "auto",
+      "name": "汽车出行"
+    }
+  ],
+  "LAW-CL-019": [
+    {
+      "key": "digital",
+      "name": "数码家电"
+    },
+    {
+      "key": "auto",
+      "name": "汽车出行"
+    }
+  ],
+  "LAW-CL-020": [
+    {
+      "key": "general",
+      "name": "通用维权规则"
+    },
+    {
+      "key": "food",
+      "name": "食品餐饮"
+    },
+    {
+      "key": "apparel",
+      "name": "服饰美妆"
+    }
+  ],
+  "LAW-CL-023": [
+    {
+      "key": "digital",
+      "name": "数码家电"
+    }
+  ],
+  "LAW-CL-024": [
+    {
+      "key": "digital",
+      "name": "数码家电"
+    }
+  ],
+  "LAW-CL-025": [
+    {
+      "key": "digital",
+      "name": "数码家电"
+    }
+  ],
+  "LAW-CL-026": [
+    {
+      "key": "general",
+      "name": "通用维权规则"
+    },
+    {
+      "key": "prepaid",
+      "name": "预付卡"
+    },
+    {
+      "key": "education",
+      "name": "教育培训"
+    }
+  ],
+  "LAW-CL-029": [
+    {
+      "key": "digital",
+      "name": "数码家电"
+    }
+  ],
+  "LAW-CL-039": [
+    {
+      "key": "general",
+      "name": "通用维权规则"
+    }
+  ],
+  "LAW-CL-040": [
+    {
+      "key": "general",
+      "name": "通用维权规则"
+    },
+    {
+      "key": "other",
+      "name": "其他消费"
+    }
+  ],
+  "LAW-CL-044": [
+    {
+      "key": "digital",
+      "name": "数码家电"
+    }
+  ],
+  "LAW-CL-045": [
+    {
+      "key": "food",
+      "name": "食品餐饮"
+    },
+    {
+      "key": "apparel",
+      "name": "服饰美妆"
+    }
+  ],
+  "LAW-CL-049": [
+    {
+      "key": "general",
+      "name": "通用维权规则"
+    },
+    {
+      "key": "auto",
+      "name": "汽车出行"
+    },
+    {
+      "key": "other",
+      "name": "其他消费"
+    }
+  ],
+  "LAW-CL-053": [
+    {
+      "key": "prepaid",
+      "name": "预付卡"
+    },
+    {
+      "key": "education",
+      "name": "教育培训"
+    }
+  ],
+  "LAW-CL-055": [
+    {
+      "key": "general",
+      "name": "通用维权规则"
+    },
+    {
+      "key": "food",
+      "name": "食品餐饮"
+    },
+    {
+      "key": "apparel",
+      "name": "服饰美妆"
+    }
+  ],
+  "LAW-CR-007": [
+    {
+      "key": "general",
+      "name": "通用维权规则"
+    },
+    {
+      "key": "home",
+      "name": "家装房产"
+    }
+  ],
+  "LAW-CR-009": [
+    {
+      "key": "digital",
+      "name": "数码家电"
+    }
+  ],
+  "LAW-CR-010": [
+    {
+      "key": "digital",
+      "name": "数码家电"
+    }
+  ],
+  "LAW-CR-011": [
+    {
+      "key": "travel",
+      "name": "旅游出行"
+    },
+    {
+      "key": "general",
+      "name": "通用维权规则"
+    }
+  ],
+  "LAW-CR-012": [
+    {
+      "key": "general",
+      "name": "通用维权规则"
+    },
+    {
+      "key": "education",
+      "name": "教育培训"
+    },
+    {
+      "key": "other",
+      "name": "其他消费"
+    }
+  ],
+  "LAW-CR-014": [
+    {
+      "key": "digital",
+      "name": "数码家电"
+    },
+    {
+      "key": "food",
+      "name": "食品餐饮"
+    },
+    {
+      "key": "apparel",
+      "name": "服饰美妆"
+    }
+  ],
+  "LAW-CR-015": [
+    {
+      "key": "food",
+      "name": "食品餐饮"
+    },
+    {
+      "key": "apparel",
+      "name": "服饰美妆"
+    }
+  ],
+  "LAW-CR-017": [
+    {
+      "key": "general",
+      "name": "通用维权规则"
+    },
+    {
+      "key": "prepaid",
+      "name": "预付卡"
+    },
+    {
+      "key": "education",
+      "name": "教育培训"
+    }
+  ],
+  "LAW-CR-019": [
+    {
+      "key": "digital",
+      "name": "数码家电"
+    }
+  ],
+  "LAW-CR-020": [
+    {
+      "key": "prepaid",
+      "name": "预付卡"
+    },
+    {
+      "key": "travel",
+      "name": "旅游出行"
+    }
+  ],
+  "LAW-CR-022": [
+    {
+      "key": "prepaid",
+      "name": "预付卡"
+    },
+    {
+      "key": "education",
+      "name": "教育培训"
+    }
+  ],
+  "LAW-CR-023": [
+    {
+      "key": "digital",
+      "name": "数码家电"
+    }
+  ],
+  "LAW-CR-024": [
+    {
+      "key": "digital",
+      "name": "数码家电"
+    }
+  ],
+  "LAW-CC-148": [
+    {
+      "key": "general",
+      "name": "通用维权规则"
+    },
+    {
+      "key": "food",
+      "name": "食品餐饮"
+    },
+    {
+      "key": "apparel",
+      "name": "服饰美妆"
+    }
+  ],
+  "LAW-CC-157": [
+    {
+      "key": "general",
+      "name": "通用维权规则"
+    }
+  ],
+  "LAW-CC-180": [
+    {
+      "key": "travel",
+      "name": "旅游出行"
+    }
+  ],
+  "LAW-CC-188": [
+    {
+      "key": "general",
+      "name": "通用维权规则"
+    }
+  ],
+  "LAW-CC-496": [
+    {
+      "key": "general",
+      "name": "通用维权规则"
+    }
+  ],
+  "LAW-CC-497": [
+    {
+      "key": "general",
+      "name": "通用维权规则"
+    }
+  ],
+  "LAW-CC-509": [
+    {
+      "key": "general",
+      "name": "通用维权规则"
+    },
+    {
+      "key": "other",
+      "name": "其他消费"
+    }
+  ],
+  "LAW-CC-563": [
+    {
+      "key": "prepaid",
+      "name": "预付卡"
+    },
+    {
+      "key": "education",
+      "name": "教育培训"
+    },
+    {
+      "key": "travel",
+      "name": "旅游出行"
+    }
+  ],
+  "LAW-CC-577": [
+    {
+      "key": "general",
+      "name": "通用维权规则"
+    },
+    {
+      "key": "home",
+      "name": "家装房产"
+    },
+    {
+      "key": "other",
+      "name": "其他消费"
+    }
+  ],
+  "LAW-CC-582": [
+    {
+      "key": "digital",
+      "name": "数码家电"
+    }
+  ],
+  "LAW-CC-587": [
+    {
+      "key": "travel",
+      "name": "旅游出行"
+    },
+    {
+      "key": "auto",
+      "name": "汽车出行"
+    }
+  ],
+  "LAW-CC-590": [
+    {
+      "key": "travel",
+      "name": "旅游出行"
+    }
+  ],
+  "LAW-CC-617": [
+    {
+      "key": "digital",
+      "name": "数码家电"
+    }
+  ],
+  "LAW-CC-832": [
+    {
+      "key": "digital",
+      "name": "数码家电"
+    }
+  ],
+  "LAW-CC-1198": [
+    {
+      "key": "home",
+      "name": "家装房产"
+    },
+    {
+      "key": "travel",
+      "name": "旅游出行"
+    }
+  ],
+  "LAW-CC-1207": [
+    {
+      "key": "digital",
+      "name": "数码家电"
+    },
+    {
+      "key": "auto",
+      "name": "汽车出行"
+    }
+  ],
+  "LAW-FS-073": [
+    {
+      "key": "food",
+      "name": "食品餐饮"
+    }
+  ],
+  "LAW-FS-148": [
+    {
+      "key": "food",
+      "name": "食品餐饮"
+    }
+  ],
+  "LAW-PQ-040": [
+    {
+      "key": "digital",
+      "name": "数码家电"
+    },
+    {
+      "key": "auto",
+      "name": "汽车出行"
+    }
+  ],
+  "LAW-PQ-041": [
+    {
+      "key": "auto",
+      "name": "汽车出行"
+    }
+  ],
+  "LAW-PQ-043": [
+    {
+      "key": "auto",
+      "name": "汽车出行"
+    }
+  ],
+  "LAW-EC-018": [
+    {
+      "key": "digital",
+      "name": "数码家电"
+    }
+  ],
+  "LAW-EC-019": [
+    {
+      "key": "digital",
+      "name": "数码家电"
+    },
+    {
+      "key": "travel",
+      "name": "旅游出行"
+    }
+  ],
+  "LAW-EC-020": [
+    {
+      "key": "digital",
+      "name": "数码家电"
+    }
+  ],
+  "LAW-PR-013": [
+    {
+      "key": "general",
+      "name": "通用维权规则"
+    },
+    {
+      "key": "digital",
+      "name": "数码家电"
+    },
+    {
+      "key": "food",
+      "name": "食品餐饮"
+    },
+    {
+      "key": "apparel",
+      "name": "服饰美妆"
+    }
+  ],
+  "LAW-PR-014": [
+    {
+      "key": "general",
+      "name": "通用维权规则"
+    },
+    {
+      "key": "digital",
+      "name": "数码家电"
+    },
+    {
+      "key": "travel",
+      "name": "旅游出行"
+    }
+  ],
+  "LAW-AD-028": [
+    {
+      "key": "general",
+      "name": "通用维权规则"
+    },
+    {
+      "key": "digital",
+      "name": "数码家电"
+    },
+    {
+      "key": "food",
+      "name": "食品餐饮"
+    },
+    {
+      "key": "apparel",
+      "name": "服饰美妆"
+    }
+  ],
+  "LAW-TR-035": [
+    {
+      "key": "travel",
+      "name": "旅游出行"
+    }
+  ],
+  "LAW-FS-034": [
+    {
+      "key": "food",
+      "name": "食品餐饮"
+    }
+  ],
+  "LAW-PQ-026": [
+    {
+      "key": "digital",
+      "name": "数码家电"
+    },
+    {
+      "key": "auto",
+      "name": "汽车出行"
+    },
+    {
+      "key": "general",
+      "name": "通用维权规则"
+    }
+  ],
+  "LAW-EC-038": [
+    {
+      "key": "digital",
+      "name": "数码家电"
+    }
+  ],
+  "LAW-EC-049": [
+    {
+      "key": "digital",
+      "name": "数码家电"
+    }
+  ],
+  "LAW-EC-061": [
+    {
+      "key": "digital",
+      "name": "数码家电"
+    }
+  ],
+  "LAW-AT-018": [
+    {
+      "key": "auto",
+      "name": "汽车出行"
+    }
+  ],
+  "LAW-AT-024": [
+    {
+      "key": "auto",
+      "name": "汽车出行"
+    }
+  ],
+  "LAW-EX-027": [
+    {
+      "key": "digital",
+      "name": "数码家电"
+    },
+    {
+      "key": "other",
+      "name": "其他消费"
+    }
+  ],
+  "LAW-CL-016": [
+    {
+      "key": "general",
+      "name": "通用维权规则"
+    },
+    {
+      "key": "apparel",
+      "name": "服饰美妆"
+    },
+    {
+      "key": "other",
+      "name": "其他消费"
+    }
+  ],
+  "LAW-CL-027": [
+    {
+      "key": "general",
+      "name": "通用维权规则"
+    },
+    {
+      "key": "apparel",
+      "name": "服饰美妆"
+    }
+  ],
+  "LAW-PI-069": [
+    {
+      "key": "digital",
+      "name": "数码家电"
+    },
+    {
+      "key": "general",
+      "name": "通用维权规则"
+    }
+  ],
+  "LAW-FS-067": [
+    {
+      "key": "food",
+      "name": "食品餐饮"
+    }
+  ],
+  "LAW-CC-1202": [
+    {
+      "key": "digital",
+      "name": "数码家电"
+    },
+    {
+      "key": "auto",
+      "name": "汽车出行"
+    }
+  ],
+  "LAW-AD-056": [
+    {
+      "key": "general",
+      "name": "通用维权规则"
+    },
+    {
+      "key": "digital",
+      "name": "数码家电"
+    },
+    {
+      "key": "food",
+      "name": "食品餐饮"
+    },
+    {
+      "key": "apparel",
+      "name": "服饰美妆"
+    }
+  ]
+}

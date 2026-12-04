@@ -1,0 +1,337 @@
+@import '@fontsource-variable/inter/index.css';
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --brand: #2563eb;
+    --brand-deep: #123b70;
+    --brand-soft: #eff6ff;
+    --ink: #172b4d;
+    --ink-muted: #64748b;
+    --line: #e5eaf2;
+    --canvas: #f8fafc;
+    --ease: cubic-bezier(0.22, 1, 0.36, 1);
+  }
+
+  html {
+    -webkit-text-size-adjust: 100%;
+    scroll-behavior: smooth;
+    overflow-x: clip;
+  }
+
+  body {
+    @apply bg-canvas text-ink font-sans antialiased;
+    font-feature-settings: 'cv02', 'cv03', 'cv04', 'cv11';
+    letter-spacing: -0.011em;
+    overflow-x: hidden;
+  }
+
+  ::selection {
+    background: #dbeafe;
+    color: #123b70;
+  }
+
+  h1,
+  h2,
+  h3,
+  h4 {
+    letter-spacing: -0.022em;
+    font-weight: 620;
+    color: var(--ink);
+  }
+
+  input,
+  textarea,
+  select {
+    font-size: 16px;
+    font-family: inherit;
+  }
+
+  :focus-visible {
+    outline: 2px solid rgba(37, 99, 235, 0.45);
+    outline-offset: 2px;
+  }
+
+  ::-webkit-scrollbar {
+    width: 10px;
+    height: 10px;
+  }
+  ::-webkit-scrollbar-track {
+    background: transparent;
+  }
+  ::-webkit-scrollbar-thumb {
+    background: #d5dde9;
+    border-radius: 999px;
+    border: 3px solid #f8fafc;
+  }
+  ::-webkit-scrollbar-thumb:hover {
+    background: #b6c2d4;
+  }
+}
+
+@layer components {
+  .page-wrap {
+    @apply mx-auto w-full max-w-content px-5 lg:px-8;
+  }
+
+  .card {
+    @apply rounded-[14px] border border-line bg-white;
+    box-shadow: 0 1px 2px rgba(16, 24, 40, 0.04), 0 1px 3px rgba(16, 24, 40, 0.03);
+  }
+
+  .card-hover {
+    transition: transform 0.4s var(--ease), box-shadow 0.4s var(--ease),
+      border-color 0.4s var(--ease);
+  }
+  .card-hover:hover {
+    transform: translateY(-3px);
+    border-color: #bfdbfe;
+    box-shadow: 0 12px 28px -12px rgba(18, 59, 112, 0.16),
+      0 4px 10px -4px rgba(18, 59, 112, 0.08);
+  }
+
+  .btn {
+    @apply inline-flex select-none items-center justify-center gap-2 rounded-[10px] text-[14px] font-medium;
+    min-height: 44px;
+    padding: 0 18px;
+    transition: background-color 0.22s var(--ease), color 0.22s var(--ease),
+      border-color 0.22s var(--ease), transform 0.16s var(--ease),
+      box-shadow 0.22s var(--ease);
+  }
+  .btn:active {
+    transform: scale(0.975);
+  }
+  .btn:disabled {
+    @apply cursor-not-allowed opacity-45;
+    transform: none;
+  }
+
+  .btn-primary {
+    @apply btn bg-brand text-white;
+    box-shadow: 0 1px 2px rgba(37, 99, 235, 0.24), inset 0 1px 0 rgba(255, 255, 255, 0.12);
+  }
+  .btn-primary:hover {
+    background: #1d4ed8;
+    box-shadow: 0 6px 16px -6px rgba(37, 99, 235, 0.5),
+      inset 0 1px 0 rgba(255, 255, 255, 0.12);
+  }
+
+  .btn-secondary {
+    @apply btn border border-line bg-white text-ink;
+  }
+  .btn-secondary:hover {
+    background: #f8fafc;
+    border-color: #cfdaea;
+  }
+
+  .btn-quiet {
+    @apply btn bg-transparent text-ink-muted;
+    padding: 0 12px;
+  }
+  .btn-quiet:hover {
+    @apply text-ink;
+    background: rgba(148, 163, 184, 0.12);
+  }
+
+  .field {
+    @apply w-full rounded-[10px] border border-line bg-white px-3.5 text-[16px] text-ink placeholder:text-ink-faint;
+    min-height: 46px;
+    transition: border-color 0.2s var(--ease), box-shadow 0.25s var(--ease),
+      background-color 0.2s var(--ease);
+  }
+  .field:hover {
+    border-color: #cfdaea;
+  }
+  .field:focus {
+    outline: none;
+    border-color: #93c5fd;
+    box-shadow: 0 0 0 4px rgba(37, 99, 235, 0.1);
+  }
+
+  .chip {
+    @apply inline-flex items-center gap-1.5 rounded-full border border-line bg-white px-3 py-1.5 text-[13px] text-ink-muted;
+    min-height: 36px;
+    transition: all 0.24s var(--ease);
+  }
+  .chip:hover {
+    border-color: #bfdbfe;
+    color: var(--brand);
+    background: #f8fbff;
+  }
+  .chip-active {
+    border-color: #bfdbfe;
+    background: var(--brand-soft);
+    color: #1d4ed8;
+    font-weight: 500;
+  }
+
+  .eyebrow {
+    @apply text-[12px] font-semibold uppercase text-brand;
+    letter-spacing: 0.12em;
+  }
+
+  .divider-soft {
+    height: 1px;
+    background: linear-gradient(90deg, transparent, #e5eaf2 18%, #e5eaf2 82%, transparent);
+  }
+
+  .nav-link {
+    @apply relative inline-flex h-9 items-center px-3 text-[14px] text-ink-muted;
+    transition: color 0.2s var(--ease);
+  }
+  .nav-link::after {
+    content: '';
+    position: absolute;
+    left: 12px;
+    right: 12px;
+    bottom: 2px;
+    height: 1.5px;
+    background: var(--brand);
+    transform: scaleX(0);
+    transform-origin: left;
+    transition: transform 0.32s var(--ease);
+    border-radius: 2px;
+  }
+  .nav-link:hover {
+    color: var(--ink);
+  }
+  .nav-link:hover::after,
+  .nav-link.is-active::after {
+    transform: scaleX(1);
+  }
+  .nav-link.is-active {
+    color: var(--ink);
+    font-weight: 500;
+  }
+
+  .text-gradient-blue {
+    background: linear-gradient(96deg, #123b70 4%, #2563eb 62%, #3b82f6 100%);
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+  }
+
+  .panel-soft {
+    background: linear-gradient(180deg, #ffffff 0%, #fbfdff 100%);
+    border: 1px solid var(--line);
+  }
+
+  .hairline-grid {
+    background-image: linear-gradient(to right, rgba(37, 99, 235, 0.06) 1px, transparent 1px),
+      linear-gradient(to bottom, rgba(37, 99, 235, 0.06) 1px, transparent 1px);
+    background-size: 56px 56px;
+  }
+}
+
+@layer utilities {
+  .reveal {
+    opacity: 0;
+    transform: translateY(18px);
+    transition: opacity 0.75s var(--ease), transform 0.75s var(--ease);
+    transition-delay: var(--reveal-delay, 0ms);
+  }
+  .reveal.is-in {
+    opacity: 1;
+    transform: translateY(0);
+  }
+
+  .reveal-soft {
+    opacity: 0;
+    transition: opacity 0.9s var(--ease);
+    transition-delay: var(--reveal-delay, 0ms);
+  }
+  .reveal-soft.is-in {
+    opacity: 1;
+  }
+
+  .mask-fade-b {
+    -webkit-mask-image: linear-gradient(to bottom, #000 62%, transparent 100%);
+    mask-image: linear-gradient(to bottom, #000 62%, transparent 100%);
+  }
+
+  .no-scrollbar::-webkit-scrollbar {
+    display: none;
+  }
+  .no-scrollbar {
+    -ms-overflow-style: none;
+    scrollbar-width: none;
+  }
+
+  .blur-locked {
+    filter: blur(5px);
+    user-select: none;
+    pointer-events: none;
+  }
+
+  .tabular {
+    font-variant-numeric: tabular-nums;
+  }
+}
+
+/* route transition */
+.route-enter-active {
+  transition: opacity 0.34s var(--ease), transform 0.34s var(--ease);
+}
+.route-leave-active {
+  transition: opacity 0.16s ease, transform 0.16s ease;
+}
+.route-enter-from {
+  opacity: 0;
+  transform: translateY(10px);
+}
+.route-leave-to {
+  opacity: 0;
+  transform: translateY(-4px);
+}
+
+/* 预览开关：?motion=off */
+html.no-motion .reveal,
+html.no-motion .reveal-soft {
+  opacity: 1 !important;
+  transform: none !important;
+  transition: none !important;
+}
+html.no-motion *,
+html.no-motion *::before,
+html.no-motion *::after {
+  transition: none !important;
+  animation: none !important;
+}
+
+@media (prefers-reduced-motion: reduce) {  html {
+    scroll-behavior: auto;
+  }
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.001ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.001ms !important;
+  }
+  .reveal {
+    opacity: 1;
+    transform: none;
+  }
+}
+
+/* 投诉函打印（2026-11-18 第三轮新增）：只输出 #print-letter 内的正式投诉函，
+   其余页面内容不进入打印；用户用浏览器“另存为 PDF”即为下载。 */
+@page {
+  margin: 20mm;
+}
+@media print {
+  body * {
+    visibility: hidden;
+  }
+  #print-letter,
+  #print-letter * {
+    visibility: visible;
+  }
+  #print-letter {
+    position: absolute;
+    inset: 0;
+  }
+}
