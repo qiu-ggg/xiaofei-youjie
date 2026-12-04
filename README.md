@@ -1,13 +1,14 @@
-# 消费有解 · 前端原型
+# 消费有解
 
-消费维权社区 Web App。Vue 3 + TypeScript + Tailwind CSS + Vite，桌面优先、兼容移动端。
+帮助普通消费者识别消费陷阱、寻找解决方案、降低维权成本的 AI 消费权益助手。社区型 Web App：Vue 3 + TypeScript + Tailwind CSS + Vite 前端，Express 后端，Supabase 存社区与账号数据，桌面优先、兼容移动端。
 案例与法条来自项目内的真实资料库（`kb/`），不是占位文本。
 
 ## 运行
 
 ```bash
 npm install
-npm run dev      # http://127.0.0.1:5180
+npm run dev      # 前端 http://127.0.0.1:5180
+npm run dev:server   # 后端接口，默认 3000（/api）
 npm run build    # 类型检查 + 产出 dist/
 ```
 
@@ -18,15 +19,16 @@ npm run build    # 类型检查 + 产出 dist/
 
 | 路由 | 页面 | 说明 |
 | --- | --- | --- |
-| `/` | 首页 | Hero、搜索、资料库统计、热门案例、最近案例、已有结果案例、领域分类、法条入口 |
-| `/cases` | 案例大厅 | 17 个真实案例，搜索、分类筛选、最新 / 参考价值排序、加载更多 |
+| `/` | AI 维权助手 | 首页即智能体：描述问题 → 三步分析 → 问题分析 / 相似案例 / 关键差异 / 解决方案 / 投诉渠道 / 协商话术 / 法条 |
+| `/home` | 首页 | Hero、搜索、资料库统计、热门案例、最近案例、已有结果案例、领域分类、法条入口 |
+| `/cases` | 案例大厅 | 200 个真实案例，搜索、分类筛选、最新 / 参考价值排序、加载更多 |
 | `/cases/:id` | 案例详情 | 事件经过、三段式处理过程、适用法条（可跳条文库定位）、消费者提示、证据清单、原始来源 |
-| `/legal` | 法律条文库 | 59 条法条，按 6 部法律分类、关键词搜索、逐条展开原文 / 解释 / 可主张 / 证据 |
-| `/assistant` | AI 维权助手 | 描述输入 → 三步分析动画 → 问题分析 / 相似案例 / 关键差异 / 解决方案 / 投诉渠道 / 协商话术 / 法条 |
+| `/legal` | 法律条文库 | 79 条法条，覆盖 13 部法律法规，关键词搜索、逐条展开原文 / 解释 / 可主张 / 证据 |
 | `/publish` | 发布案例 | 六段式编辑器、完成度、AI 整理（可选）、匿名开关 |
-| `/pricing` | 会员 | 月付/年付、三档方案、功能对比、FAQ、支付弹窗 |
+| `/posts/:id` | 帖子详情 | 社区帖子正文、评论、收藏、私信作者 |
+| `/messages` | 消息 | 私信列表与对话 |
 | `/profile` | 个人中心 | 案例 / 收藏 / 评论 / 分析记录 / 会员信息 |
-| `/login` | 登录 | 手机号 + 验证码，演示验证码 `1234`；验证通过后第二步填账号名 |
+| `/login` | 登录 | 邮箱 + 密码登录，注册需邮箱验证码 |
 
 ## 静态文本版（对外可读）
 
@@ -35,11 +37,11 @@ npm run build    # 类型检查 + 产出 dist/
 ```
 /llms.txt                  LLM 索引（llmstxt.org 格式）
 /read/                     总览：规模、结构、各页链接
-/read/cases.html           17 个案例全文（单页）
+/read/cases.html           200 个案例全文（单页）
 /read/case/CASE-001.html   单个案例，含同类案例
-/read/legal.html           59 条法条，带 #LAW-xx 锚点
+/read/legal.html           79 条法条，带 #LAW-xx 锚点
 /read/guides.html          8 篇场景指引
-/read/all.txt              全量纯文本，约 83KB，最适合直接喂给模型
+/read/all.txt              全量纯文本，最适合直接喂给模型
 ```
 
 由 `scripts/gen-static.mjs` 从 `kb/library/*.json` 生成，`npm run build` 与 `start:cloud` 都会跑它，也可以单独 `npm run gen:static`。页面自带浅色/深色两套配色，正文 820px 宽，可直接打印。站内页脚有「文本版（供 AI 读取）」入口。
@@ -49,7 +51,7 @@ npm run build    # 类型检查 + 产出 dist/
 ```
 src/
   components/      共享组件（页头、页脚、案例卡、搜索、数字滚动…）
-  views/           9 个页面
+  views/           10 个页面
   data/            kb.ts 读资料库；cases.ts 做视图适配；analysis.ts 为示例分析文本
   composables/     useAuth（登录态）
   directives/      v-reveal（IntersectionObserver 入场）
@@ -60,8 +62,8 @@ src/
 
 案例与法条放在项目根的 `kb/`，前端通过 `src/data/kb.ts` 读取 `kb/library/*.json`。
 
-- 17 个真实案例，来自中消协及地方消协、消保委公开案例，已脱敏改写，每条保留 `sourceUrl`
-- 59 条法律条文，覆盖消法、消保条例、民法典、电子商务法、产品质量法、食品安全法
+- 200 个真实案例，来自中消协及地方消协、消保委公开案例、法院判决与行政查处公开报道，已脱敏改写，每条保留 `sourceUrl`
+- 79 条法律条文，覆盖消法、消法实施条例、民法典、电子商务法、食品安全法、产品质量法、价格法、广告法、个人信息保护法等 13 部法律法规
 - 8 个场景维权指引
 
 案例在界面上一律署名「官方」，具体来源机构只保留在数据里供溯源。改了 `kb/data/` 后执行 `python kb/scripts/build_library.py` 重新生成 `kb/library/`，前端会自动跟着变。
@@ -79,13 +81,13 @@ src/
 
 基础类：`.btn-primary` `.btn-secondary` `.btn-quiet` `.card` `.card-hover` `.field` `.chip` `.eyebrow` `.nav-link`。
 
-## 接后端时改哪里
+## 后端现状
 
-- 数据源：`src/data/cases.ts`、`src/data/analysis.ts` 两处替换为接口请求，页面层不用动。
-- AI 分析：`AssistantView.start()` 里的定时器替换为「提交 → 轮询/流式 → 渲染结果」，步骤状态已按 `stepIndex` 驱动。
+- 数据源：案例与法条读 `kb/library/*.json`（前端直读）；社区数据（帖子、评论、收藏、私信）走 Supabase，服务端接口在 `server/routes/`。
+- AI 分析：`POST /api/analyze` 做资料库检索（见下方「AI 分析真实化」），大模型改写仅在配置密钥时启用；智能体多步任务走 `POST /api/agent`。
 - 支付：已按支付宝 AI 网页应用收款实现，见下方「支付宝支付接入」。
-- 登录：`useAuth` 的 `login()` 换成真实鉴权与 token 存储。
-- 图片上传：`PublishView` / `AssistantView` 目前用 `URL.createObjectURL` 本地预览，接后端后换成预签名上传。
+- 登录：Supabase 邮箱 + 密码，注册需邮箱验证码，见 `useAuth` 与 `server/routes/auth-proxy.js`。
+- 图片上传：`PublishView` / `AssistantView` 目前用 `URL.createObjectURL` 本地预览，尚未接预签名上传。
 
 ## 支付宝支付接入
 
@@ -142,9 +144,9 @@ npm start
 
 ## 已知限制
 
-- 所有案例、统计、分析结果均为演示数据，页面上已标注。
-- AI 推理、账号体系未接入，相关按钮为界面演示。
-- 支付代码已完成，但本机尚未写入应用密钥，付款链路未实际跑通。
+- 案例与法条均为真实资料（每条保留原始来源）；分析结果来自资料库检索，大模型改写仅在配置密钥时启用。
+- 账号体系已接 Supabase（邮箱 + 密码，注册需邮箱验证码）；社区后端（发帖、评论、收藏、私信）已部署。
+- 支付代码已完成（支付宝 AI 网页应用收款），沙箱全链路尚未真实跑通，正式收款待接入。
 - 构建体积未优化，图标按需引入（`lucide-vue-next`）。
 
 ## AI 分析真实化（2026-11-17 改进）
